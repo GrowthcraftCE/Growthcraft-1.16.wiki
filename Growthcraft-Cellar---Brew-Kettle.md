@@ -4,6 +4,9 @@ Wheat in the stone cutter makes grain
 ## Roasting Grain
 Using the roaster, roast the grain to the desired darkness
 
+|| Roasted Grain || Redstone || Ticks || Secs ||
+| Pale Golden Roasted Grain | 1 | 40 | 2 |
+
 ## Wort
 Add the roasted grain to water in the brew kettle to produce the given "Wort". 
 
