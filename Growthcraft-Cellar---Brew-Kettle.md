@@ -2,9 +2,10 @@
 Wheat in the stone cutter makes grain
 
 ## Roasting Grain
-Using the roaster, roast the grain to the desired darkness
+Using the roaster, roast the grain to the desired darkness. Adding redstone dust will determine how long the roaster will run to process the given grain. No redstone will actually be consumed.
 
-|| Roasted Grain || Redstone || Ticks || Secs ||
+| Roasted Grain | Redstone | Ticks | Secs |
+| ------------- | -------- | ----- | ---- |
 | Pale Golden Roasted Grain | 1 | 40 | 2 |
 
 ## Wort
