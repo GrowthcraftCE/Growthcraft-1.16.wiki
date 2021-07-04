@@ -7,6 +7,13 @@ Using the roaster, roast the grain to the desired darkness. Adding redstone dust
 | Roasted Grain | Redstone | Ticks | Secs |
 | ------------- | -------- | ----- | ---- |
 | Pale Golden Roasted Grain | 1 | 40 | 2 |
+| Golden Roasted Grain | 2 | 80 | 4 |
+| Amber Roasted Grain | 3 | 120 | 8 |
+| Deep Amber Roasted Grain | 4 | 160 | 10 |
+| Copper Roasted Grain | 5 | 200 | 12 |
+| Deep Copper Roasted Grain | 6 | 240 | 14 |
+| Brown Roasted Grain | 7 | 280 | 16 |
+| Dark Roasted Grain | 8 | 320 | 18 |
 
 ## Wort
 Add the roasted grain to water in the brew kettle to produce the given "Wort". 
