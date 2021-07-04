@@ -22,6 +22,11 @@ Add hops to the given Wort to produce Hopped Wort. Note not all ales will have a
 
 Adding roasted grain to a "Roasted Grain" Wort will make the basis of an Imperial style ale which will add a secondary effect after fermentation.
 
+| Fluid | Amount | Input Item | Processing Time | Result |
+| ----- | ------ | ---------- | --------------- | ------ |
+| Water | 250 mb | "Roasted" Grain | 600 ticks | Roasted Grain Wort 250 mb |
+| "Roasted" Wort | 250 mb | "Roasted" Grain | 600 ticks | Roasted Grain Wort (Imperial) 250 mb |
+
 ## Fermenting
 Add the wort to a fermentation barrel with yeast to produced the given fermented ale and start using the effects.  
 
