@@ -9,7 +9,7 @@ Add the roasted grain to water in the brew kettle to produce the given "Wort".
 
 Add hops to the given Wort to produce Hopped Wort. Note not all ales will have a hops requirement (stouts). 
 
-Adding roasted grain to a Wort will make the basis of an Imperial style ale which will add a secondary effect after fermentation.
+Adding roasted grain to a "Roasted Grain" Wort will make the basis of an Imperial style ale which will add a secondary effect after fermentation.
 
 ## Fermenting
 Add the wort to a fermentation barrel with yeast to produced the given fermented ale and start using the effects.  
