@@ -43,7 +43,7 @@ Adding roasted grain to a "Roasted Grain" Wort will make the basis of an Imperia
 | Brown Wort | Lager Yeast | Brown Lager |
 | Dark Wort | Brewers Yeast | Stout* |
 | Dark Wort | Lager Yeast | Black Lager |
-* Denotes Imperial Capable
+^ Denotes Imperial Capable
 
 ## Fermenting
 Add the wort to a fermentation barrel with yeast to produced the given fermented ale and start using the effects.  
