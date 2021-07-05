@@ -31,7 +31,7 @@ Adding roasted grain to a "Roasted Grain" Wort will make the basis of an Imperia
 | ---- | ----- | ------ | ------ |
 | Pale Golden Wort | Brewers Yeast | Pale Ale |
 | Pale Golden Wort | Lager Yeast | Pale Lager |
-| Golden Wort | Brewers Yeast | India Pale Ale* |
+| Golden Wort | Brewers Yeast | India Pale Ale^ |
 | Golden Wort | Lager Yeast | Pilsner |
 | Amber Wort | Brewers Yeast | Amber Ale |
 | Amber Wort | Lager Yeast | Amber Lager |
@@ -41,7 +41,7 @@ Adding roasted grain to a "Roasted Grain" Wort will make the basis of an Imperia
 | Deep Copper Wort | Brewers Yeast | Old Port Ale | 
 | Brown Wort | Brewers Yeast | Brown Ale |
 | Brown Wort | Lager Yeast | Brown Lager |
-| Dark Wort | Brewers Yeast | Stout* |
+| Dark Wort | Brewers Yeast | Stout^ |
 | Dark Wort | Lager Yeast | Black Lager |
 ^ Denotes Imperial Capable
 
