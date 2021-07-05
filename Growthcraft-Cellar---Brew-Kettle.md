@@ -30,12 +30,12 @@ Adding roasted grain to a "Roasted Grain" Wort will make the basis of an Imperia
 | Wort | Yeast | Result | Effect |
 | ---- | ----- | ------ | ------ |
 | Pale Golden Wort | Brewers Yeast | Pale Ale |
-| Golden Wort | Brewers Yeast | India Pale Ale |
+| Golden Wort | Brewers Yeast | India Pale Ale* |
 | Amber Wort | Brewers Yeast | Amber Ale |
 | Copper Wort | Brewers Yeast | Copper Ale |
 | Deep Copper Wort | Brewers Yeast | Old Port Ale | 
 | Brown Brown | Brewers Yeast | Brown Ale |
-| Dark Wort | Brewers Yeast | Stout |
+| Dark Wort | Brewers Yeast | Stout* |
 | Pale Golden Wort | Lager Yeast | Pale Lager |
 | Golden Wort | Lager Yeast | Pilsner |
 | Amber Wort | Lager Yeast | Amber Lager |
@@ -43,6 +43,7 @@ Adding roasted grain to a "Roasted Grain" Wort will make the basis of an Imperia
 | Copper Wort | Lager Yeast | Copper Lager |
 | Brown Wort | Lager Yeast | Brown Lager |
 | Dark Wort | Lager Yeast | Black Lager |
+^ * Denotes Imperial Capable
 
 ## Fermenting
 Add the wort to a fermentation barrel with yeast to produced the given fermented ale and start using the effects.  
