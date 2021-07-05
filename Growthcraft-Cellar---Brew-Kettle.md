@@ -28,6 +28,7 @@ Adding roasted grain to a "Roasted Grain" Wort will make the basis of an Imperia
 | "Roasted" Wort | 250 mb | "Roasted" Grain | 600 | 30 | Roasted Grain Wort (Imperial) 250 mb |
 
 | Wort | Yeast | Result | Effect |
+| ---- | ----- | ------ | ------ |
 | Pale Golden Wort | Brewers Yeast | Pale Ale |
 | Golden Wort | Brewers Yeast | India Pale Ale |
 | Amber Wort | Brewers Yeast | Amber Ale |
@@ -35,7 +36,6 @@ Adding roasted grain to a "Roasted Grain" Wort will make the basis of an Imperia
 | Deep Copper Wort | Brewers Yeast | Old Port Ale | 
 | Brown Brown | Brewers Yeast | Brown Ale |
 | Dark Wort | Brewers Yeast | Stout |
-
 | Pale Golden Wort | Lager Yeast | Pale Lager |
 | Golden Wort | Lager Yeast | Pilsner |
 | Amber Wort | Lager Yeast | Amber Lager |
