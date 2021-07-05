@@ -34,4 +34,15 @@ Add redstone to the fermentation barrel to increase duration.
 
 Add glowstone to the fermentation barrel to increase effect level.  
 
+| Fluid | Amount | Input Item | Ticks | Secs | Result |
+| ----- | ------ | ---------- | ----- | ---- | ------ |
+| "Roasted" Grain Wort | 1000 mb | Yeast Variety | 8000 | 400 | Fermented Style "Ale" |
+| Fermented Fluid | 1000 mb | Redstone | See Below | See Below | Duration Level +1 |
+| Fermented Fluid | 1000 mb | Glowstone | ? | ? | Effect Level +1 |
+
+| Duration Level | Length | Ferment Ticks | Secs |
+| -------------- | ------ | ------------- | ---- |
+| 1 (Default) | 0:30 | - | - |
+| 2 | 3:00 | 3600 | 180 |
+| 3 | 8:00 | 9600 | 480 |
 
