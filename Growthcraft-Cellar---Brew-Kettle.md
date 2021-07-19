@@ -54,7 +54,7 @@ Add glowstone to the fermentation barrel to increase effect level.
 
 | Fluid | Amount | Input Item | Ticks | Secs | Result |
 | ----- | ------ | ---------- | ----- | ---- | ------ |
-| "Roasted" Grain Wort | 1000 mb | Yeast Variety | 8000 | 400 | Fermented Style "Ale" |
+| "Roasted" Grain Wort | 1000 mb | Yeast Variety | 3600 | 180 | Fermented Style "Ale" |
 | Fermented Fluid | 1000 mb | Redstone | See Below | See Below | Duration Level +1 |
 | Fermented Fluid | 1000 mb | Glowstone | ? | ? | Effect Level +1 |
 
