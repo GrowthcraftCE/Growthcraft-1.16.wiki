@@ -27,24 +27,6 @@ Adding roasted grain to a "Roasted Grain" Wort will make the basis of an Imperia
 | Water | 250 mb | "Roasted" Grain | 600 | 30 | Roasted Grain Wort 250 mb |
 | "Roasted" Wort | 250 mb | "Roasted" Grain | 600 | 30 | Roasted Grain Wort (Imperial) 250 mb |
 
-| Wort | Yeast | Result | Effect |
-| ---- | ----- | ------ | ------ |
-| Pale Golden Wort | Brewers Yeast | Pale Ale |
-| Pale Golden Wort | Lager Yeast | Pale Lager |
-| Golden Wort | Brewers Yeast | India Pale Ale^ |
-| Golden Wort | Lager Yeast | Pilsner |
-| Amber Wort | Brewers Yeast | Amber Ale |
-| Amber Wort | Lager Yeast | Amber Lager |
-| Deep Amber Wort | Lager Yeast | Viena Lager |
-| Copper Wort | Brewers Yeast | Copper Ale |
-| Copper Wort | Lager Yeast | Copper Lager |
-| Deep Copper Wort | Brewers Yeast | Old Port Ale | 
-| Brown Wort | Brewers Yeast | Brown Ale |
-| Brown Wort | Lager Yeast | Brown Lager |
-| Dark Wort | Brewers Yeast | Stout^ |
-| Dark Wort | Lager Yeast | Black Lager |
-^ Denotes Imperial Capable
-
 ## Fermenting
 Add the wort to a fermentation barrel with yeast to produced the given fermented ale and start using the effects.  
 
@@ -63,4 +45,23 @@ Add glowstone to the fermentation barrel to increase effect level.
 | 1 (Default) | 0:30 | - | - |
 | 2 | 3:00 | 3600 | 180 |
 | 3 | 8:00 | 9600 | 480 |
+
+
+| Wort | Yeast | Result | Effect |
+| ---- | ----- | ------ | ------ |
+| Pale Golden Wort | Brewers Yeast | Pale Ale |
+| Pale Golden Wort | Lager Yeast | Pale Lager |
+| Golden Wort | Brewers Yeast | India Pale Ale^ |
+| Golden Wort | Lager Yeast | Pilsner |
+| Amber Wort | Brewers Yeast | Amber Ale |
+| Amber Wort | Lager Yeast | Amber Lager |
+| Deep Amber Wort | Lager Yeast | Viena Lager |
+| Copper Wort | Brewers Yeast | Copper Ale |
+| Copper Wort | Lager Yeast | Copper Lager |
+| Deep Copper Wort | Brewers Yeast | Old Port Ale | 
+| Brown Wort | Brewers Yeast | Brown Ale |
+| Brown Wort | Lager Yeast | Brown Lager |
+| Dark Wort | Brewers Yeast | Stout^ |
+| Dark Wort | Lager Yeast | Black Lager |
+^ Denotes Imperial Capable
 
