@@ -49,10 +49,10 @@ Add glowstone to the fermentation barrel to increase effect level.
 
 | Wort | Yeast | Result | Effect |
 | ---- | ----- | ------ | ------ |
-| Pale Golden Wort | Brewers Yeast | Pale Ale | Haste I (0:15) |
-| Pale Golden Wort | Lager Yeast | Pale Lager | Speed I (0:15) |
-| Golden Wort | Brewers Yeast | India Pale Ale | Regeneration I (0:15) |
-| Golden Wort | Lager Yeast | Pilsner | Resistance I (0:15) |
+| Pale Golden Wort | Brewers Yeast | Pale Ale | Haste I (0:30) |
+| Pale Golden Wort | Lager Yeast | Pale Lager | Speed I (0:30) |
+| Golden Wort | Brewers Yeast | India Pale Ale | Regeneration I (0:30) |
+| Golden Wort | Lager Yeast | Pilsner | Resistance I (0:30) |
 | Amber Wort | Brewers Yeast | Amber Ale | Haste II (3:00) |
 | Amber Wort | Lager Yeast | Amber Lager | Speed II (3:00) |
 | Deep Amber Wort | Lager Yeast | Vienna Lager | Luck (1:00) |
