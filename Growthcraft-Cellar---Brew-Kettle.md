@@ -49,19 +49,20 @@ Add glowstone to the fermentation barrel to increase effect level.
 
 | Wort | Yeast | Result | Effect |
 | ---- | ----- | ------ | ------ |
-| Pale Golden Wort | Brewers Yeast | Pale Ale |
-| Pale Golden Wort | Lager Yeast | Pale Lager |
-| Golden Wort | Brewers Yeast | India Pale Ale^ |
-| Golden Wort | Lager Yeast | Pilsner |
-| Amber Wort | Brewers Yeast | Amber Ale |
-| Amber Wort | Lager Yeast | Amber Lager |
-| Deep Amber Wort | Lager Yeast | Viena Lager |
-| Copper Wort | Brewers Yeast | Copper Ale |
-| Copper Wort | Lager Yeast | Copper Lager |
-| Deep Copper Wort | Brewers Yeast | Old Port Ale | 
-| Brown Wort | Brewers Yeast | Brown Ale |
-| Brown Wort | Lager Yeast | Brown Lager |
-| Dark Wort | Brewers Yeast | Stout^ |
-| Dark Wort | Lager Yeast | Black Lager |
-^ Denotes Imperial Capable
+| Pale Golden Wort | Brewers Yeast | Pale Ale | Haste I (0:15) |
+| Pale Golden Wort | Lager Yeast | Pale Lager | Speed I (0:15) |
+| Golden Wort | Brewers Yeast | India Pale Ale | Regeneration I (0:15) |
+| Golden Wort | Lager Yeast | Pilsner | Resistance I (0:15) |
+| Amber Wort | Brewers Yeast | Amber Ale | Haste II (3:00) |
+| Amber Wort | Lager Yeast | Amber Lager | Speed II (3:00) |
+| Deep Amber Wort | Lager Yeast | Vienna Lager | Luck (1:00) |
+| Copper Wort | Brewers Yeast | Copper Ale | Regeneration II (3:00) |
+| Copper Wort | Lager Yeast | Copper Lager | Resistance II (3:00) |
+| Deep Copper Wort | Brewers Yeast | Old Port Ale | Luck (5:00) |
+| Brown Wort | Brewers Yeast | Brown Ale | Haste III (5:00) |
+| Brown Wort | Lager Yeast | Brown Lager | Speed III (5:00) |
+| Dark Wort | Brewers Yeast | Stout | Regeneration III (5:00) |
+| Dark Wort | Lager Yeast | Black Lager | Resistance III  (5:00) |
+| Stout | Brewers Yeast | Imperial Stout | Hero of the Village (5:00) |
+
 
