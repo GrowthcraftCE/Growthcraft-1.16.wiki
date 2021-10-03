@@ -30,7 +30,7 @@ Origin Yeast
 
 ## Ferment Barrel Recipes
 
-`
+```
 {
   "type": "growthcraft_cellar:ferment_barrel_recipe",
   "processing_time": 260,
@@ -58,4 +58,4 @@ Origin Yeast
   ],
   "color": "0xF6D02E"
 }
-`
+```
