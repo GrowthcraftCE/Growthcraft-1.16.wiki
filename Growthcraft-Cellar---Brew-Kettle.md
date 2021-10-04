@@ -25,7 +25,7 @@ Adding roasted grain to a "Roasted Grain" Wort will make the basis of an Imperia
 | Fluid | Amount | Input Item | Ticks | Secs | Result |
 | ----- | ------ | ---------- | ----- | ---- | ------ |
 | Water | 250 mb | "Roasted" Grain | 600 | 30 | Roasted Grain Wort 250 mb |
-| "Roasted" Wort | 250 mb | "Roasted" Grain | 600 | 30 | Roasted Grain Wort (Imperial) 250 mb |
+| "Roasted" Wort | 250 mb | Hops | 600 | 30 | "Roasted Grain" Wort (Hopped) 250 mb |
 
 ## Fermenting
 Add the wort to a fermentation barrel with yeast to produced the given fermented ale and start using the effects.  
@@ -51,7 +51,7 @@ Add glowstone to the fermentation barrel to increase effect level.
 | ---- | ----- | ------ | ------ |
 | Pale Golden Wort | Brewers Yeast | Pale Ale | Haste I (0:30) |
 | Pale Golden Wort | Lager Yeast | Pale Lager | Speed I (0:30) |
-| Golden Wort | Brewers Yeast | India Pale Ale | Regeneration I (0:30) |
+| Golden Wort (Hopped) | Brewers Yeast | India Pale Ale | Regeneration I (0:30) |
 | Golden Wort | Lager Yeast | Pilsner | Resistance I (0:30) |
 | Amber Wort | Brewers Yeast | Amber Ale | Haste II (3:00) |
 | Amber Wort | Lager Yeast | Amber Lager | Speed II (3:00) |
