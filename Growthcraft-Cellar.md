@@ -21,12 +21,13 @@ Cork Tree Leaves
 Cork Tree Bark
 
 ## Yeast
-    
-Brewer’s Yeast
-Lager Yeast
-Bayanus Yeast
-Ethereal Yeast
-Origin Yeast
+In order to ferment a fluid you must use the right yeast. While yeast can be found randomly by harvesting flowers throughout the world, you can grow yeast using a heated culture jar and a fluid that helps the yeast grow.
+
+| Fluid | Yeast |
+| ----- | ----- |
+| Wort | Brewer’s Yeast |
+| Wort | Lager Yeast |
+| Grape Juice | Bayanus Yeast |
 
 ## Ferment Barrel Recipes
 Growthcraft Cellar Ferment Barrel recipes are all defined in the data pack via recipe JSON files. This allows for flexibility via custom data packs.
