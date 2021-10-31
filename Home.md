@@ -10,11 +10,11 @@ Growthcraft is the hear to the series. It adds various ales, lagers, wine, sake,
 ### Growthcraft Trapper
 Growthcraft Trapper is the new fistrap mod. The plan is to add more traps in the future.
 
-GitHub: https://github.com/GrowthcraftCE/Growthcraft-Trapper
+GitHub: https://github.com/GrowthcraftCE/Growthcraft-Trapper   
 Curse Forge: https://www.curseforge.com/minecraft/mc-mods/growthcraft-trapper
 
 ### Growthcraft Decorations
 Growthcraft Decorations is a collection of decorative blocks that we in the Growthcraft mod and more. Blocks like wool stairs, missing slabs, and various other vanilla based decorative blocks.
 
-GitHub: https://github.com/GrowthcraftCE/Growthcraft-Deco
+GitHub: https://github.com/GrowthcraftCE/Growthcraft-Deco   
 Curse Forge: https://www.curseforge.com/minecraft/mc-mods/growthcraft-decorations
