@@ -12,6 +12,10 @@ Cultured Milk is the basis for making cheese. This is created by adding fluids a
 
 Add 4 Milk Buckets (4,000 mb), 1 Rennet Bucket (1,000 mb), and 1 Starter Culture to Mixing Vat and activate it by right-clicking on the mixing vat with a wooden sword. After an amount of time, the mixing vat will consume the fluids and the starter culture to produce Cultured Milk (4,000 mb) and Whey (1,000 mb). The whey will need to be extracted, using an empty bucket from the top of the vat.
 
+| Input Fluid | Reagent Fluid | Ingredients | Activation Tool | Process Time |
+| ----------- | ------------- | ----------- | --------------- | ------------ |
+| Milk (4000mb) | Rennet (1000mb) | 1 Starter Culture | Wooden Sword | 60 secs |
+
 ### Cheese Curds
 
 Cheese curds are produced in the Mixing Vat by combining cultured milk with up to three item ingredients. Similar to making the cultured milk, the processing is activated with a wooden sword. In order to draw out the resulting cheese curds, a cheesecloth is used to "pull" the curds out of the mixing vat and will be consumed during the process. 
