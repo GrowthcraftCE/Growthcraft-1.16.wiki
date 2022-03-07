@@ -28,9 +28,13 @@ The mixing vat fluid recipes allow for combining two fluids and up to three ingr
 #### Mixing Vat Fluid Recipe Schema
 
 `processing_time` Amount of ticks to complete the recipe. (20 ticks/1 sec)
+
 `result_type` Set to fluid to tell the serializer which schema to parse.
+
 `input_fluid` Fluid and Amount of fluid needed. (Max 4000mb / 4 Buckets)
+
 `reagent_fluid` Fluid and Amount of fluid needed to react with the input fluid. (Max 1000mb / 1 Bucket)
+
 `ingredients` An array of items for the recipe. (Max 3 Items in the array)
 
 
