@@ -23,6 +23,13 @@ The Mixing Vat Recipe serializer has two formats: fluid and item.
 
 ### Mixing Vat Fluid Recipe
 
+The mixing vat fluid recipes allow for combining two fluids and up to three ingredients. After activating the mixing and waiting for the processing duration a resulting fluid and potential waste fluid will be produced. The activation tool will not be consumed when activating the mixing process. 
+
+#### Mixing Vat Fluid Recipe Schema
+
+
+#### Mixing Vat Fluid Recipe Example
+
 ```
 {
   "type": "growthcraft_milk:mixing_vat_recipe",
