@@ -1,6 +1,6 @@
 ## Overview
 
-The Growthcraft Milk Vat is used to mix fluids and items to mix them into either fluid-based or item-based results such as cheese and cheese curds. Fluids are added to the mixing vat by right-clicking on the block with a filled bucket of fluid. There are two fluid tanks 
+The Growthcraft Milk Vat is used to mix fluids and items to process them into either fluid-based or item-based results such as cheese and cheese curds. Fluids are added to the mixing vat by right-clicking on the block with a filled bucket of fluid. There are two fluid handlers that are accessible by either the top face of the block or the sides. Items are added by dropping them into the bucket area of the vat or if the GUI is enabled items can be placed manually. In order for the mixing vat to start mixing the ingredients, it must be right-click activated by the activation tool listed in the recipe. This is generally a wooden sword. If the recipe results in an item, there will be a secondary activation tool that will be consumed upon drawing the item (cheese curds require a cheesecloth).  
 
 ## Cheese Making
 
@@ -15,3 +15,76 @@ Add 4 Milk Buckets (4,000 mb), 1 Rennet Bucket (1,000 mb), and 1 Starter Culture
 
 
 ### Waxing and Aging Cheese
+
+
+## Recipe File Format
+
+The Mixing Vat Recipe serializer has two formats: fluid and item. 
+
+### Mixing Vat Fluid Recipe
+
+```
+{
+  "type": "growthcraft_milk:mixing_vat_recipe",
+  "processing_time": 1200,
+  "result_type": "fluid",
+  "input_fluid": {
+    "fluid": "growthcraft_milk:milk_fluid",
+    "amount": 4000
+  },
+  "reagent_fluid": {
+    "fluid": "growthcraft_milk:rennet_fluid",
+    "amount": 1000
+  },
+  "ingredients": [
+    {
+      "item": "growthcraft_milk:starter_culture",
+      "count": 1
+    }
+  ],
+  "result_fluid": {
+    "fluid": "growthcraft_milk:cultured_milk_fluid",
+    "amount": 4000
+  },
+  "result_fluid_waste": {
+    "fluid": "growthcraft_milk:whey_fluid",
+    "amount": 1000
+  },
+  "activation_tool": {
+    "item": "minecraft:stick"
+  }
+}
+```
+
+### Mixing Vat Item Recipe
+
+```
+{
+  "type": "growthcraft_milk:mixing_vat_recipe",
+  "processing_time": 1200,
+  "result_type": "item",
+  "input_fluid": {
+    "fluid": "growthcraft_milk:cheese_base_fluid",
+    "amount": 4000
+  },
+  "ingredients": [
+    {
+      "item": "growthcraft_milk:salt",
+      "count": 1
+    },
+    {
+      "item": "minecraft:orange_dye",
+      "count": 1
+    }
+  ],
+  "result_item": {
+    "item": "growthcraft_milk:cheese_curds_cheddar"
+  },
+  "activation_tool": {
+    "item": "minecraft:stick"
+  },
+  "result_activation_tool": {
+    "item": "growthcraft_milk:cheese_cloth"
+  }
+}
+```
