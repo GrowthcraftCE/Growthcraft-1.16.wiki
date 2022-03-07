@@ -20,7 +20,7 @@ Add 4 Milk Buckets (4,000 mb), 1 Rennet Bucket (1,000 mb), and 1 Starter Culture
 
 Cheese curds are produced in the Mixing Vat by combining cultured milk with up to three item ingredients. Similar to making the cultured milk, the processing is activated with a wooden sword. In order to draw out the resulting cheese curds, a cheesecloth is used to "pull" the curds out of the mixing vat and will be consumed during the process. 
 
-| Ingredients |  |  | Result Item |
+| Ingredients | - | - | Result Item |
 | ----------- | - | - | ----------- |
 | 1 Salt | 1 Orange Dye | | Cheddar Cheese Curds |
 
