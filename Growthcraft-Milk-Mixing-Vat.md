@@ -4,18 +4,25 @@ The Growthcraft Milk Vat is used to mix fluids and items to process them into ei
 
 ## Cheese Making
 
+The process for making cheese involves mixing ingredients in the Mixing Vat, draining the cheese curds, pressing the drained cheese curds, and finally aging/waxing the cheese.
+
 ### Cultured Milk
 
-Cultured Milk is the basis for making cheese. This is created by adding fluids and ingredients to the mixing vat.
+Cultured Milk is the basis for making cheese. This is created by adding fluids and ingredients to the mixing vat. 
 
 Add 4 Milk Buckets (4,000 mb), 1 Rennet Bucket (1,000 mb), and 1 Starter Culture to Mixing Vat and activate it by right-clicking on the mixing vat with a wooden sword. After an amount of time, the mixing vat will consume the fluids and the starter culture to produce Cultured Milk (4,000 mb) and Whey (1,000 mb). The whey will need to be extracted, using an empty bucket from the top of the vat.
 
 ### Cheese Curds
 
+Cheese curds are produced in the Mixing Vat by combining cultured milk with up to three item ingredients. Similar to making the cultured milk, the processing is activated with a wooden sword. In order to draw out the resulting cheese curds, a cheesecloth is used to "pull" the curds out of the mixing vat and will be consumed during the process. 
 
+Before you can press the curds into cheese, the resulting curds from the vat must be hung on a block. After a couple of seconds there will be a visual dripping effect that will last 30 seconds until the curds are drained. Right-click activating the hanging curds will resulted in a "Drained" variation of the given cheese that is being made. 
+
+The drained curds now need to be placed into the Cheese Press so that the curds will be formed into a wheel shape.
 
 ### Waxing and Aging Cheese
 
+After the cheese has been pressed, it will need to either be dry-aged or waxed. Dry aging is completed by placing the cheese wheel into the world and eventually it will change in color and become aged. Waxing is done by activating the cheese wheel block with the respective wax. Note that only aged and waxed cheeses are able to be sliced into a consumable food item.
 
 ## Recipe File Format
 
