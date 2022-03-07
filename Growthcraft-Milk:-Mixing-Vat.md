@@ -23,6 +23,15 @@ Cheese curds are produced in the Mixing Vat by combining cultured milk with up t
 | Ingredients | - | - | Result Item |
 | ----------- | - | - | ----------- |
 | 1 Salt | 1 Orange Dye | | Cheddar Cheese Curds |
+| 1 Salt | 1 Grape | | Gorgonzola Cheese Curds |
+| 1 Salt | 1 Wheat | | Emmentaler Cheese Curds |
+| 1 Salt | 1 Wine Bucket | | Appenzeller Cheese Curds |
+| 1 Salt | 1 Salt | 1 Yellow Dye | Asiago Cheese Curds |
+| 1 Salt | 1 White Dye | | Parmesan Cheese Curds |
+| 1 Salt | 1 Red Dye | | Monterey Cheese Curds |
+| 1 Salt | 1 Yellow Dye | | Provolone Cheese Curds |
+| 1 Salt | 1 Gray Dye | | Gouda Cheese Curds |
+| 1 Salt | 1 Rotten Flesh | | Casu Marzu Cheese Curds |
 
 Before you can press the curds into cheese, the resulting curds from the vat must be hung on a block. After a couple of seconds, there will be a visual dripping effect that will last 30 seconds until the curds are drained. Right-click activating the hanging curds will result in a "Drained" variation of the given cheese that is being made. 
 
