@@ -37,6 +37,11 @@ The mixing vat fluid recipes allow for combining two fluids and up to three ingr
 
 `ingredients` An array of items for the recipe. (Max 3 Items in the array)
 
+`result_fluid` Fluid and Amount of the resulting fluid. Will be placed into the Input FluidTank. (Max 4000mb / 4 Bucket)
+
+`waste_fluid` Fluid and Ammount of the waste fluid. Will be placed into the Reagent FluidTank. Can be set to Air for no waste. (Max 1000mb / 1 Bucket)
+
+`activation_tool` Item tool that needs to be used to activate the block. This item will not be consumed by the process.
 
 #### Mixing Vat Fluid Recipe Example
 
