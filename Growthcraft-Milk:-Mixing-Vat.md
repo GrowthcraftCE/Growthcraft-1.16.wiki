@@ -20,7 +20,12 @@ Add 4 Milk Buckets (4,000 mb), 1 Rennet Bucket (1,000 mb), and 1 Starter Culture
 
 Cheese curds are produced in the Mixing Vat by combining cultured milk with up to three item ingredients. Similar to making the cultured milk, the processing is activated with a wooden sword. In order to draw out the resulting cheese curds, a cheesecloth is used to "pull" the curds out of the mixing vat and will be consumed during the process. 
 
-Before you can press the curds into cheese, the resulting curds from the vat must be hung on a block. After a couple of seconds there will be a visual dripping effect that will last 30 seconds until the curds are drained. Right-click activating the hanging curds will resulted in a "Drained" variation of the given cheese that is being made. 
+| Ingredients | Result Item |
+| ----------- | ----------- |
+| 1 Salt
+1 Orange Dye | Cheddar Cheese Curds |
+
+Before you can press the curds into cheese, the resulting curds from the vat must be hung on a block. After a couple of seconds, there will be a visual dripping effect that will last 30 seconds until the curds are drained. Right-click activating the hanging curds will result in a "Drained" variation of the given cheese that is being made. 
 
 The drained curds now need to be placed into the Cheese Press so that the curds will be formed into a wheel shape.
 
