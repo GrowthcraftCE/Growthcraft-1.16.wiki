@@ -23,9 +23,9 @@ Cheese curds are produced in the Mixing Vat by combining cultured milk with up t
 | Ingredients | - | - | Result Item |
 | ----------- | - | - | ----------- |
 | 1 Salt | 1 Orange Dye | | Cheddar Cheese Curds |
-| 1 Salt | 1 Grape | | Gorgonzola Cheese Curds |
+| 1 Salt | 1 Purple, Red, or White] Grape | | Gorgonzola Cheese Curds |
 | 1 Salt | 1 Wheat | | Emmentaler Cheese Curds |
-| 1 Salt | 1 Wine Bucket | | Appenzeller Cheese Curds |
+| 1 Salt | 1 [Purple, Red, or White] Grape | 1 Bayanus Yeast| Appenzeller Cheese Curds |
 | 1 Salt | 1 Salt | 1 Yellow Dye | Asiago Cheese Curds |
 | 1 Salt | 1 White Dye | | Parmesan Cheese Curds |
 | 1 Salt | 1 Red Dye | | Monterey Cheese Curds |
