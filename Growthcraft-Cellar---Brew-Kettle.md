@@ -1,8 +1,19 @@
+We have introduced a new brewing process that is more true to the actual process of making ale. With the release of Growtchraft 6 for Minecraft 1.16, we have introduced a new device called the roaster. Using the roaster, you can roast grain to a specific darkness, which will, in turn, produce different ales and lagers.
+
+## Overall Process
+1. Grow wheat
+2. Place wheat into the stonecutter to make grain.
+3. Place grain and the respective amount of redstone into the roaster.
+4. Place the roasted grain into the Brew Kettle with water to make the style of wort that you want.
+5. Place the resulting wort fluid into a Ferment Barrel with Brewers or Lagers yeast.
+6. Using a bottle draw the fermented fluid out of the Ferment Barrel.
+7. Enjoy.
+
 ## Grain
 Wheat in the stone cutter makes grain
 
 ## Roasting Grain
-Using the roaster, roast the grain to the desired darkness. Adding redstone dust will determine how long the roaster will run to process the given grain. No redstone will actually be consumed.
+Using the roaster, roast the grain to the desired darkness. Adding redstone dust will determine how long the roaster will run to process the given grain. No redstone will actually be consumed. (based on feedback, this will be changing)
 
 | Roasted Grain | Redstone | Ticks | Secs |
 | ------------- | -------- | ----- | ---- |
@@ -25,10 +36,12 @@ Adding roasted grain to a "Roasted Grain" Wort will make the basis of an Imperia
 | Fluid | Amount | Input Item | Ticks | Secs | Result |
 | ----- | ------ | ---------- | ----- | ---- | ------ |
 | Water | 250 mb | "Roasted" Grain | 600 | 30 | Roasted Grain Wort 250 mb |
-| "Roasted" Wort | 250 mb | Hops | 600 | 30 | "Roasted Grain" Wort (Hopped) 250 mb |
+| Water | 250 mb | Wheat | 600 | 30 | Wort 250 mb |
+
+:notebook: Generic wort is used in the Culture Jar to duplicate yeast.
 
 ## Fermenting
-Add the wort to a fermentation barrel with yeast to produced the given fermented ale. Drawing the fermented fluid from the ferment barrel with a bottle will produce the given Ale, Lager, or Wine.  
+Add the wort to a fermentation barrel with yeast to produce the given fermented ale. Drawing the fermented fluid from the fermenting barrel with a bottle will produce the given Ale, Lager, or Wine.  
 
 | Wort | Yeast | Result | Effect |
 | ---- | ----- | ------ | ------ |
